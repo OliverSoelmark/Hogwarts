@@ -45,7 +45,7 @@ TextUi ui = new TextUi();
             while(scanner.hasNext()){
             String name = scanner.next();
             String house = scanner.next();
-            int age = scanner.nextInt();
+            int age = Integer.parseInt(scanner.next().trim());
 
             House house1 = new House(house);
             Student student = new Student(name,house1,age);
